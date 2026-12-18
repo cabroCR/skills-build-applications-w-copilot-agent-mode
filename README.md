@@ -10,3 +10,60 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 [![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/cabroCR/skills-build-applications-w-copilot-agent-mode/issues/1)
 
+1. Explain and preserve presentation, logic, and data-tier boundaries.
+1. Use failing tests and explicit contracts to bound Copilot's work.
+1. Implement and test Mongoose data models and representative seed data.
+1. Implement and test Express API behavior, including validation and error states.
+1. Implement and test React routes and API-driven user experiences.
+1. Verify the integrated system and review a multi-tier pull request before merging.
+
+### How to start this exercise
+
+Simply copy the exercise to your account, then give your favorite Octocat (Mona) **about 20 seconds** to prepare the first lesson, then **refresh the page**.
+
+[![Copy Exercise](https://img.shields.io/badge/Copy%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/new?template_owner=skills&template_name=build-applications-w-copilot-agent-mode&owner=%40me&name=skills-build-applications-w-copilot-agent-mode&description=Exercise:+Build+and+test+a+multi-tier+application+with+GitHub+Copilot&visibility=public)
+
+<details>
+<summary>Having trouble? 🤷</summary><br/>
+
+When copying the exercise, we recommend the following settings:
+
+- For owner, choose your personal account or an organization to host the repository.
+- We recommend creating a public repository, since private repositories will use Actions minutes.
+- If the exercise is not ready in 20 seconds, open the **Actions** tab in your copied repository.
+- If a job failed, rerun it once. If it fails again, open an issue with the workflow log link.
+- If Steps 1–4 do not advance after you push, open the **Actions** tab, select that step's workflow, choose **Run workflow**, and run it on the `build-octofit-app` branch.
+- Step 5 has no **Run workflow** button because it grades merged pull requests only. If it does not advance, follow the recovery instructions in Step 5 and merge a new pull request from `build-octofit-app` into `main`.
+
+</details>
+
+---
+
+&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+
+--
+URL del ejercicio: https://learn.microsoft.com/es-mx/training/modules/github-copilot-agent-mode/4-exercise
+
+# Ejercicio práctico: desarrollo del rastreador de OctoFit
+## Este ejercicio le guía por los pasos siguientes:
+
+Configure un GitHub Codespace para el desarrollo.
+Instale y configure GitHub Copilot.
+Use el modo agente de Copilot para generar y refinar los componentes clave de la aplicación.
+Implemente el seguimiento de fitness, las tablas de clasificación y los perfiles de usuario con asistencia de IA.
+Pruebe y optimice el código generado por ia.
+
+##Comenzar
+Haga clic en Iniciar el ejercicio en GitHub para ir a un repositorio de plantillas donde complete una serie de desafíos de codificación. Antes de empezar, siga estos pasos:
+
+Seleccione Start course (Iniciar curso ) o Use this template (Usar esta plantilla ) para crear su propio repositorio. Se recomienda usar un repositorio público, ya que los repositorios privados consumen minutos de acciones. Espere unos 20 segundos después de la instalación y actualice la página.
+
+Siga las instrucciones LÉAME del repositorio para completar el ejercicio.
+
+##Características de la aplicación
+OctoFit Tracker incluye:
+- Perfiles de usuario para estudiantes y profesores de gimnasio.
+- Seguimiento de actividades para supervisar el progreso de la aptitud.
+- Creación y administración de equipos para objetivos colaborativos.
+- Tablas de clasificación para clasificar el rendimiento de los alumnos.
+- Sugerencias de entrenamiento personalizadas para ayudar a los alumnos a mejorar.
