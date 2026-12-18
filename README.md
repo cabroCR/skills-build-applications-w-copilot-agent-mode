@@ -1,21 +1,14 @@
 # Build and test a multi-tier application with GitHub Copilot
 
-_Use GitHub Copilot agent mode to implement, test, and review a React + Express + MongoDB application from executable contracts._
+<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
-<img src=".github/images/octofit-tracker.png" alt="GitHub Skills banner for Mergington High School: Build and test a multi-tier application with GitHub Copilot" width="720"/>
+Hey cabroCR!
 
-## Welcome
+Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
-- **Who is this for**: Developers comfortable with GitHub, VS Code, JavaScript/TypeScript, and basic GitHub Copilot workflows.
-- **What you will learn**: How to use Copilot agent mode as an engineering partner while preserving architecture boundaries, working from tests, validating generated code, and reviewing a multi-tier change.
-- **What you will build**: OctoFit Tracker with activity tracking, team management, a competitive leaderboard, and personalized workout suggestions.
-- **Prerequisites**:
-  - [Getting Started with GitHub Copilot](https://github.com/skills/getting-started-with-github-copilot)
-  - Familiarity with React, HTTP APIs, and automated tests.
-  - Access to [GitHub Codespaces](https://github.com/features/codespaces).
-- **How long**: 90–120 minutes, depending on your GitHub Copilot familiarity.
+Remember, it's self-paced so feel free to take a break! ☕️
 
-In this exercise, you will:
+[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/cabroCR/skills-build-applications-w-copilot-agent-mode/issues/1)
 
 1. Explain and preserve presentation, logic, and data-tier boundaries.
 1. Use failing tests and explicit contracts to bound Copilot's work.
