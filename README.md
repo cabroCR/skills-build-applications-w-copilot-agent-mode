@@ -47,3 +47,30 @@ When copying the exercise, we recommend the following settings:
 ---
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+
+--
+URL del ejercicio: https://learn.microsoft.com/es-mx/training/modules/github-copilot-agent-mode/4-exercise
+
+# Ejercicio práctico: desarrollo del rastreador de OctoFit
+## Este ejercicio le guía por los pasos siguientes:
+
+Configure un GitHub Codespace para el desarrollo.
+Instale y configure GitHub Copilot.
+Use el modo agente de Copilot para generar y refinar los componentes clave de la aplicación.
+Implemente el seguimiento de fitness, las tablas de clasificación y los perfiles de usuario con asistencia de IA.
+Pruebe y optimice el código generado por ia.
+
+##Comenzar
+Haga clic en Iniciar el ejercicio en GitHub para ir a un repositorio de plantillas donde complete una serie de desafíos de codificación. Antes de empezar, siga estos pasos:
+
+Seleccione Start course (Iniciar curso ) o Use this template (Usar esta plantilla ) para crear su propio repositorio. Se recomienda usar un repositorio público, ya que los repositorios privados consumen minutos de acciones. Espere unos 20 segundos después de la instalación y actualice la página.
+
+Siga las instrucciones LÉAME del repositorio para completar el ejercicio.
+
+##Características de la aplicación
+OctoFit Tracker incluye:
+- Perfiles de usuario para estudiantes y profesores de gimnasio.
+- Seguimiento de actividades para supervisar el progreso de la aptitud.
+- Creación y administración de equipos para objetivos colaborativos.
+- Tablas de clasificación para clasificar el rendimiento de los alumnos.
+- Sugerencias de entrenamiento personalizadas para ayudar a los alumnos a mejorar.
